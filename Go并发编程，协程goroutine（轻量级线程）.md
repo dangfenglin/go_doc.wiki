@@ -134,3 +134,10 @@ for data := range ch {
                 break
         }
     }
+
+golang的缓冲channel和无缓冲channel的区别
+
+无缓冲的与有缓冲channel有着重大差别
+
+那就是一个是同步的 一个是非同步的
+
