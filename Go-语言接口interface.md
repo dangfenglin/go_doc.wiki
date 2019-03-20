@@ -9,5 +9,5 @@ interface定义
 type  接口名称 interface {  
 method1 (参数列表) 返回值列表  
 method2 (参数列表) 返回值列表  
-...
+...  
 }  
