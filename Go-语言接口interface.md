@@ -5,9 +5,9 @@ interface(接口)是golang最重要的特性之一，Interface类型可以定义
 * interface是一种类型，并且是指针类型
 * interface的更重要的作用在于多态实现  
 
-interface定义
-type  接口名称 interface {
-method1 (参数列表) 返回值列表
-method2 (参数列表) 返回值列表
+interface定义  
+type  接口名称 interface {  
+method1 (参数列表) 返回值列表  
+method2 (参数列表) 返回值列表  
 ...
-}
+}  
