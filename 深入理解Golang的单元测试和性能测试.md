@@ -7,6 +7,14 @@ go test 子命令是go语言包的测试驱动程序，在一个包目录中,以
 * 实例函数的名称以Example开头,用来提供机器检测过的文档。   
 go test工具扫描*_test.go文件来寻找特殊函数,并生成以个临时的main包来调用他们，然后编译和运行，并汇报结果，最后清空临时文件。   
 # 单元测试或者功能测试  
+* 文件名必须是_test.go结尾。    
+* 必须import testing这个包。  
+* 所有的测试用例函数必须是Test开头。  
+* 测试用例会按照源代码中写的顺序依次执行。  
+* 测试函数TestXxx()的参数是testing.T，我们可以使用该类型来记录错误或者是测试状态。  
+* 测试格式：func TestXxx (t *testing.T),Xxx部分可以为任意的字母数字的组合，但是首字母不能是小写字母[a-z]。  
+* 函数中通过调用testing.T的Error, Errorf, FailNow, Fatal, FatalIf方法，说明测试不通过，调用Log方法用来记录测试的信息。  
+
 
 
 
