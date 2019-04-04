@@ -19,7 +19,7 @@ go test工具扫描*_test.go文件来寻找特殊函数,并生成以个临时的
 * 选项-run的参数是一个正则表达式。例如:go test -v -run="French|Canal",  go test -v -run TestA select_test.go 。  
 * 我们必须重新使用不带开关的go test 来运行一次整个测试套件。  
 * 随机测试，随机测试不确定性，遇到失败，一定要记录足够信息便于重现问题。  
-
+# 基准测试,Benchmark函数  
 
 
 
