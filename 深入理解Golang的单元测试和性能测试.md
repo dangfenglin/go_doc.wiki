@@ -9,11 +9,18 @@ go test工具扫描*_test.go文件来寻找特殊函数,并生成以个临时的
 # 单元测试或者功能测试  
 * 文件名必须是_test.go结尾。    
 * 必须import testing这个包。  
-* 所有的测试用例函数必须是Test开头。  
+* 测试格式：func TestXxx (t *testing.T)，所有的测试用例函数必须是Test开头，可选的后缀名称必须以大写字母开头。  
+* 测试函数TestXxx()的参数是testing.T，我们可以使用该类型来记录错误或者是测试状态。Log和Logf方法用于日志输出，默认只输出错误日志，如果要输出全部日志需要使用-v标识运行go test命令。函数中通过调用testing.T的Error, Errorf, FailNow, Fatal, FatalIf方法，说明测试不通过，调用Log方法用来记录测试的信息。Fail标记用例失败，但继续执行当前用例。FailNow标记用例失败并且立即停止执行当前用例，继续执行下一个（默认按书写顺序）用例。Error等价于Log加Fail，Errorf等价于Logf加Fail。SkipNow标记跳过并停止执行该用例，继续执行下一个用例。Skip等价于Log加SkipNow，Skipf等价于Logf加SkipNow，Skipped返还用例是否被跳过。  
 * 测试用例会按照源代码中写的顺序依次执行。  
-* 测试函数TestXxx()的参数是testing.T，我们可以使用该类型来记录错误或者是测试状态。  
-* 测试格式：func TestXxx (t *testing.T),Xxx部分可以为任意的字母数字的组合，但是首字母不能是小写字母[a-z]。  
-* 函数中通过调用testing.T的Error, Errorf, FailNow, Fatal, FatalIf方法，说明测试不通过，调用Log方法用来记录测试的信息。  
+* 测试用例文件使用 go test 指令来执行，没有也不需要 main() 作为函数入口。所有在以_test结尾的源码内以Test开头的函数会自动被执行。  
+* 测试用例可以不传入 *testing.T 参数。  
+* 单元测试使用 go test 命令启动，例如：go test helloworld_test.go。  
+* 选项-v可以输出包中每个测试用例的名称和执行时间，显示详细的流程。例如：go test -v helloworld_test.go。  
+* 选项-run的参数是一个正则表达式。例如:go test -v -run="French|Canal",  go test -v -run TestA select_test.go 。  
+* 我们必须重新使用不带开关的go test 来运行一次整个测试套件。  
+
+
+
 
 
 
