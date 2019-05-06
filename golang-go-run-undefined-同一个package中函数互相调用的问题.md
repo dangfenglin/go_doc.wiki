@@ -22,5 +22,5 @@ func Test(){
 编译的结果如下：
 
 D:\goWork\src\test>go run a.go  
-# command-line-arguments  
+command-line-arguments  
 .\a.go:4:2: undefined: Test  
