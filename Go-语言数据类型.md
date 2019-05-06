@@ -87,3 +87,9 @@ IEEE-754 64位浮点型数
 与 uint 一样大小
 5	uintptr
 无符号整型，用于存放一个指针
+
+# Go 语言类型转换
+类型转换用于将一种数据类型的变量转换为另外一种类型的变量。  
+Go 语言类型转换基本格式如下：  
+type_name(expression)  
+type_name 为类型，expression 为表达式。   
