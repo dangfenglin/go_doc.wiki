@@ -19,3 +19,8 @@ func Test(){
     fmt.Println("Hello gopher!")  
 }  
 `
+编译的结果如下：
+
+D:\goWork\src\test>go run a.go  
+# command-line-arguments  
+.\a.go:4:2: undefined: Test  
