@@ -26,6 +26,7 @@
 * CTRL+SHIFT+U，可以将选中内容进行大小写转化。
 ## goland File/keymap/Default
 # goland窗口设置
+goland窗口还原
 # gopath配置
 # GoLand 设置与配置
 * 将 tab 改为 4个空格
