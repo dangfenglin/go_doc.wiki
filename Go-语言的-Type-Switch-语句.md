@@ -1,0 +1,1 @@
+Type Switch 的基本用法
