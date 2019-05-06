@@ -28,6 +28,8 @@
 # goland窗口设置
 goland窗口还原
 # gopath配置
+gopath配置完毕必须重启goland才有效
+gopath配置完毕必须重启控制台cmd 才有效
 # GoLand 设置与配置
 * 将 tab 改为 4个空格
 * GoLand 取消 import 自动导入
