@@ -4,6 +4,13 @@
 1. CTRL+SHIFT+E，打开最近更改的文件。
 1. CTRL+N，可以快速打开struct结构体。
 1. CTRL+SHIFT+N，可以快速打开文件。
+代码格式化：  
+1. CTRL+ALT+T，可以把代码包在一个块内，例如if{…}else{…}。
+1. CTRL+ALT+L，格式化代码。
+1. CTRL+空格，代码提示。
+1. CTRL+/，单行注释。CTRL+SHIFT+/，进行多行注释。
+1. CTRL+B，快速打开光标处的结构体或方法（跳转到定义处）。
+1. CTRL+“+/-”，可以将当前方法进行展开或折叠。
 # goland窗口设置
 # gopath配置
 # GoLand 设置与配置
