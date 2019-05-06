@@ -6,10 +6,8 @@ a.go
 package main
 
 func main(){  
-    Test()
-}
-
-
+    Test()  
+}  
 
 b.go
 
@@ -18,6 +16,6 @@ package main
 import "fmt"
 
 func Test(){  
-    fmt.Println("Hello gopher!")
+    fmt.Println("Hello gopher!")  
 }
 `
