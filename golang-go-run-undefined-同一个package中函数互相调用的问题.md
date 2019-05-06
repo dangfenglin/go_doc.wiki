@@ -5,7 +5,7 @@ a.go
 
 package main
 
-func main(){
+func main(){  
     Test()
 }
 
@@ -17,7 +17,7 @@ package main
 
 import "fmt"
 
-func Test(){
+func Test(){  
     fmt.Println("Hello gopher!")
 }
 `
