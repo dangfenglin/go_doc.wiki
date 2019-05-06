@@ -16,6 +16,14 @@
 * CTRL+F，查找文本。
 * CTRL+SHIFT+F，进行全局查找。
 * CTRL+G，快速定位到某行。
+## 代码编辑
+* ALT+Q，可以看到当前方法的声明。
+* CTRL+Backspace，按单词进行删除。
+* SHIFT+ENTER，可以向下插入新行，即使光标在当前行的中间。
+* CTRL+X，删除当前光标所在行。
+* CTRL+D，复制当前光标所在行。
+* ALT+SHIFT+UP/DOWN，可以将光标所在行的代码上下移动。
+* CTRL+SHIFT+U，可以将选中内容进行大小写转化。
 # goland窗口设置
 # gopath配置
 # GoLand 设置与配置
