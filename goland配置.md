@@ -24,6 +24,7 @@
 * CTRL+D，复制当前光标所在行。
 * ALT+SHIFT+UP/DOWN，可以将光标所在行的代码上下移动。
 * CTRL+SHIFT+U，可以将选中内容进行大小写转化。
+## goland File/keymap/Default
 # goland窗口设置
 # gopath配置
 # GoLand 设置与配置
