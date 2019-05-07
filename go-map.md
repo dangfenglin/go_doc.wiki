@@ -21,7 +21,8 @@ func TestJson2Map(t *testing.T) {
     t.Log(mapResult)  
 }` 
 
-`*this = make(map[int64]*CombatSpiritItem, 0)
+`func (this *CombatSpiritBag) UnmarshalJSON(data []byte) error {
+	*this = make(map[int64]*CombatSpiritItem, 0)
 	if len(data) == 0 {
 		return nil
 	}
@@ -45,7 +46,5 @@ func TestJson2Map(t *testing.T) {
 		combatSpiritItem.DefenderUserName = string(a[4].(string))
 		(*this)[combatSpiritItem.CombatspiritId] = combatSpiritItem
 	}
-	return nil` 
-
-
-
+	return nil
+}`
