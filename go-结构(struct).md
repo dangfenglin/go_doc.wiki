@@ -20,6 +20,11 @@ type struct_variable_type struct {
 variable_name := structure_variable_type {value1, value2...valuen}  
 或  
 variable_name := structure_variable_type { key1: value1, key2: value2..., keyn: valuen} 
+
+struct定义的三种形式：  
+a: 　　var stu Student  
+b:　　var stu *Student = new(Student)  
+c:　　var stu *Student = &Student{}  
 ## 访问结构体成员
 如果要访问结构体成员，需要使用点号 . 操作符，格式为：  
 结构体.成员名" 
