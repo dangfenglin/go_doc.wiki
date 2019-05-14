@@ -26,9 +26,9 @@ variable_name := structure_variable_type { key1: value1, key2: value2..., keyn: 
 ## 结构体作为函数参数  
 你可以像其他数据类型一样将结构体类型作为参数传递给函数。并以以上实例的方式访问结构体变量
 ## 结构体指针
-你可以定义指向结构体的指针类似于其他指针变量，格式如下：
-var struct_pointer *Books
-以上定义的指针变量可以存储结构体变量的地址。查看结构体变量地址，可以将 & 符号放置于结构体变量前：
-struct_pointer = &Book1;
-使用结构体指针访问结构体成员，使用 "." 操作符：
-struct_pointer.title;
+你可以定义指向结构体的指针类似于其他指针变量，格式如下：  
+var struct_pointer *Books  
+以上定义的指针变量可以存储结构体变量的地址。查看结构体变量地址，可以将 & 符号放置于结构体变量前：  
+struct_pointer = &Book1;  
+使用结构体指针访问结构体成员，使用 "." 操作符：  
+struct_pointer.title;  
