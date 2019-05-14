@@ -6,5 +6,5 @@ runtime.GOMAXPROCS(逻辑CPU数量)
 =1：单核心执行。
 >1：多核并发执行。
 
-一般情况下，可以使用 runtime.NumCPU() 查询 CPU 数量，并使用 runtime.GOMAXPROCS() 函数进行设置，例如：
-runtime.GOMAXPROCS(runtime.NumCPU())
+一般情况下，可以使用 runtime.NumCPU() 查询 CPU 数量，并使用 runtime.GOMAXPROCS() 函数进行设置，例如：  
+runtime.GOMAXPROCS(runtime.NumCPU())  
