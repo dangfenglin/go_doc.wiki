@@ -19,4 +19,7 @@ type struct_variable_type struct {
 ## 一旦定义了结构体类型，它就能用于变量的声明，语法格式如下：
 variable_name := structure_variable_type {value1, value2...valuen}  
 或  
-variable_name := structure_variable_type { key1: value1, key2: value2..., keyn: valuen}  
+variable_name := structure_variable_type { key1: value1, key2: value2..., keyn: valuen} 
+## 访问结构体成员
+如果要访问结构体成员，需要使用点号 . 操作符，格式为：  
+结构体.成员名" 
