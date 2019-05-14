@@ -46,68 +46,68 @@ struct_pointer.title;
 * 如果一个struct嵌套了另一个【有名】的结构体，那么这个模式叫做组合  
 * 如果一个struct嵌套了多个匿名结构体，那么这个结构可以直接访问多个匿名结构体的方法，从而实现多重继承  
 ## go中如何实现多态
-`package main
+`package main  
 
-import "fmt"
+import "fmt"  
 
-type AnimalIF interface {
-    Sleep()
-    Age() int
-    Type() string
-}
-type Animal struct {
-    MaxAge int
-}
-
-/*=======================================================*/
-
-type Cat struct {
-    Animal Animal
-}
-
-func (this *Cat) Sleep() {
-    fmt.Println("Cat need sleep")
-}
-func (this *Cat) Age() int {
-    return this.Animal.MaxAge
-}
-func (this *Cat) Type() string {
-    return "Cat"
-}
+type AnimalIF interface {  
+    Sleep()  
+    Age() int  
+    Type() string  
+}  
+type Animal struct {  
+    MaxAge int  
+}  
 
 /*=======================================================*/
 
-type Dog struct {
-    Animal Animal
-}
+type Cat struct {  
+    Animal Animal  
+}  
 
-func (this *Dog) Sleep() {
-    fmt.Println("Dog need sleep")
-}
-func (this *Dog) Age() int {
-    return this.Animal.MaxAge
-}
-func (this *Dog) Type() string {
-    return "Dog"
-}
+func (this *Cat) Sleep() {  
+    fmt.Println("Cat need sleep")  
+}  
+func (this *Cat) Age() int {  
+    return this.Animal.MaxAge  
+}  
+func (this *Cat) Type() string {  
+    return "Cat"  
+}  
 
-/*=======================================================*/
+/*=======================================================*/  
 
-func Factory(name string) AnimalIF {
-    switch name {
-    case "dog":
-        return &Dog{Animal{MaxAge: 20}}
-    case "cat":
-        return &Cat{Animal{MaxAge: 10}}
-    default:
-        panic("No such animal")
-    }
-}
+type Dog struct {  
+    Animal Animal  
+}  
 
-/*======================================================*/
+func (this *Dog) Sleep() {  
+    fmt.Println("Dog need sleep")  
+}  
+func (this *Dog) Age() int {  
+    return this.Animal.MaxAge  
+}  
+func (this *Dog) Type() string {  
+    return "Dog"  
+}  
 
-func main() {
-    animal := Factory("dog")
-    animal.Sleep()
-    fmt.Printf("%s max age is: %d", animal.Type(), animal.Age())
-}`
+/*=======================================================*/  
+
+func Factory(name string) AnimalIF {  
+    switch name {  
+    case "dog":  
+        return &Dog{Animal{MaxAge: 20}}  
+    case "cat":  
+        return &Cat{Animal{MaxAge: 10}}  
+    default:  
+        panic("No such animal")  
+    }  
+}  
+
+/*======================================================*/  
+
+func main() {   
+    animal := Factory("dog")  
+    animal.Sleep()  
+    fmt.Printf("%s max age is: %d", animal.Type(), animal.Age())  
+}`  
