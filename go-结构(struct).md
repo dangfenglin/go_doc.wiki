@@ -8,3 +8,11 @@
 * struct类型是值类型
 * struct类型可以嵌套
 * GO语言没有class类型，只有struct类型
+## 定义结构体
+结构体定义需要使用 type 和 struct 语句。struct 语句定义一个新的数据类型，结构体有中有一个或多个成员。type 语句设定了结构体的名称。结构体的格式如下：  
+type struct_variable_type struct {  
+   member definition;  
+   member definition;  
+   ...
+   member definition;  
+}  
