@@ -2,9 +2,9 @@
 runtime.GOMAXPROCS(逻辑CPU数量)
 
 这里的逻辑CPU数量可以有如下几种数值：  
-* <1：不修改任何数值。  
-* =1：单核心执行。  
-*  >1：多核并发执行。  
+* （< 1）：不修改任何数值。  
+* （= 1）：单核心执行。  
+* （> 1）：多核并发执行。  
 
 一般情况下，可以使用 runtime.NumCPU() 查询 CPU 数量，并使用 runtime.GOMAXPROCS() 函数进行设置，例如：  
 runtime.GOMAXPROCS(runtime.NumCPU())  
