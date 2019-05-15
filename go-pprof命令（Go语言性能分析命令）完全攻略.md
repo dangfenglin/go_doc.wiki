@@ -71,6 +71,7 @@ func main() {
 
 性能分析需要可执行配合才能生成分析结果，因此使用命令行对程序进行编译，代码如下：  
 $ go build -o cpu cpu.go  
-$ go tool pprof --pdf cpu cpu.pprof > cpu.pdf  
+$ ./cpu  
+$ go tool pprof --pdf cpu cpu.pprof > cpu.pdf    
 
 最终生成 cpu.pdf 文件，使用 PDF 查看器打开文件，观察后发现下图所示的某个地方可能存在瓶颈。
