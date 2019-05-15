@@ -3,3 +3,19 @@ Go 语言工具链中的 go pprof 可以帮助开发者快速分析及定位各�
 性能分析首先需要使用 runtime.pprof 包嵌入到待分析程序的入口和结束处。runtime.pprof 包在运行时对程序进行每秒 100 次的采样，最少采样 1 秒。然后将生成的数据输出，让开发者写入文件或者其他媒介上进行分析。
 
 go pprof 工具链配合 Graphviz 图形化工具可以将 runtime.pprof 包生成的数据转换为 PDF 格式，以图片的方式展示程序的性能分析结果。
+
+安装第三方图形化显式分析数据工具（Graphviz）
+Graphviz 是一套通过文本描述的方法生成图形的工具包。描述文本的语言叫做 DOT。
+
+在 www.graphviz.org（http://www.graphviz.org）网站可以获取到最新的 Graphviz 各平台的安装包。
+
+CentOS 下，可以使用 yum 指令直接安装：
+$ yum install graphiviz
+
+安装第三方性能分析来分析代码包
+runtime.pprof 提供基础的运行时分析的驱动，但是这套接口使用起来还不是太方便，例如：
+输出数据使用 io.Writer 接口，虽然扩展性很强，但是对于实际使用不够方便，不支持写入文件。
+默认配置项较为复杂。
+
+很多第三方的包在系统包 runtime.pprof 的技术上进行便利性封装，让整个测试过程更为方便。这里使用 github.com/pkg/profile 包进行例子展示，使用下面代码安装这个包：
+$ go get github.com/pkg/profile
