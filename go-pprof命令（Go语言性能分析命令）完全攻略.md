@@ -69,7 +69,7 @@ func main() {
     time.Sleep(time.Second)
 }`
 
-性能分析需要可执行配合才能生成分析结果，因此使用命令行对程序进行编译，代码如下：
+性能分析需要可执行配合才能生成分析结果，因此使用命令行对程序进行编译，代码如下：  
 $ go build -o cpu cpu.go  
 $ go tool pprof --pdf cpu cpu.pprof > cpu.pdf  
 
